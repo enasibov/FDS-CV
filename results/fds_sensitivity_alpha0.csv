@@ -1,0 +1,61 @@
+dataset,group,alpha0,rho
+moons_noise0,Synthetic 2-D,0.5,0.4179841897233201
+moons_noise0,Synthetic 2-D,0.6,0.41699604743083
+moons_noise0,Synthetic 2-D,0.7,0.4387351778656126
+moons_noise0,Synthetic 2-D,0.8,0.5948616600790514
+moons_noise10,Synthetic 2-D,0.5,0.681535855448899
+moons_noise10,Synthetic 2-D,0.6,0.7142857142857144
+moons_noise10,Synthetic 2-D,0.7,0.7063805759457934
+moons_noise10,Synthetic 2-D,0.8,0.7571993224167138
+moons_noise20,Synthetic 2-D,0.5,0.5636363636363637
+moons_noise20,Synthetic 2-D,0.6,0.5207792207792208
+moons_noise20,Synthetic 2-D,0.7,0.5
+moons_noise20,Synthetic 2-D,0.8,0.5662337662337662
+circles_noise0,Synthetic 2-D,0.5,0.7032484635645303
+circles_noise0,Synthetic 2-D,0.6,0.7032484635645303
+circles_noise0,Synthetic 2-D,0.7,0.694468832309043
+circles_noise0,Synthetic 2-D,0.8,0.6628621597892889
+circles_noise10,Synthetic 2-D,0.5,0.4819401444788441
+circles_noise10,Synthetic 2-D,0.6,0.4943240454076367
+circles_noise10,Synthetic 2-D,0.7,0.500515995872033
+circles_noise10,Synthetic 2-D,0.8,0.5789473684210527
+circles_noise20,Synthetic 2-D,0.5,0.6140350877192983
+circles_noise20,Synthetic 2-D,0.6,0.6578947368421053
+circles_noise20,Synthetic 2-D,0.7,0.6000000000000001
+circles_noise20,Synthetic 2-D,0.8,0.6421052631578947
+vardens_noise0,Synthetic 2-D,0.5,0.7121367521367521
+vardens_noise0,Synthetic 2-D,0.6,0.7538461538461538
+vardens_noise0,Synthetic 2-D,0.7,0.7675213675213675
+vardens_noise0,Synthetic 2-D,0.8,0.7969230769230767
+vardens_noise10,Synthetic 2-D,0.5,0.7846153846153845
+vardens_noise10,Synthetic 2-D,0.6,0.7982905982905983
+vardens_noise10,Synthetic 2-D,0.7,0.8099145299145298
+vardens_noise10,Synthetic 2-D,0.8,0.8338461538461538
+vardens_noise20,Synthetic 2-D,0.5,0.7123076923076922
+vardens_noise20,Synthetic 2-D,0.6,0.7746153846153846
+vardens_noise20,Synthetic 2-D,0.7,0.7892307692307692
+vardens_noise20,Synthetic 2-D,0.8,0.8015384615384615
+blobs5d_noise0,High-dimensional,0.5,0.904892234006158
+blobs5d_noise0,High-dimensional,0.6,0.9144714334587752
+blobs5d_noise0,High-dimensional,0.7,0.9110502907971264
+blobs5d_noise0,High-dimensional,0.8,0.8966814916182005
+blobs5d_noise10,High-dimensional,0.5,0.8803418803418802
+blobs5d_noise10,High-dimensional,0.6,0.8776068376068377
+blobs5d_noise10,High-dimensional,0.7,0.8611965811965812
+blobs5d_noise10,High-dimensional,0.8,0.8454700854700854
+blobs10d_noise0,High-dimensional,0.5,0.912861624259324
+blobs10d_noise0,High-dimensional,0.6,0.9017079121645172
+blobs10d_noise0,High-dimensional,0.7,0.904496340188219
+blobs10d_noise0,High-dimensional,0.8,0.9072847682119206
+blobs10d_noise10,High-dimensional,0.5,0.938377268058884
+blobs10d_noise10,High-dimensional,0.6,0.921944539541253
+blobs10d_noise10,High-dimensional,0.7,0.921944539541253
+blobs10d_noise10,High-dimensional,0.8,0.93632317699418
+blobs20d_noise0,High-dimensional,0.5,0.9544025157232704
+blobs20d_noise0,High-dimensional,0.6,0.9599056603773586
+blobs20d_noise0,High-dimensional,0.7,0.9591194968553458
+blobs20d_noise0,High-dimensional,0.8,0.9520440251572329
+blobs20d_noise10,High-dimensional,0.5,0.8905587668593449
+blobs20d_noise10,High-dimensional,0.6,0.8805394990366089
+blobs20d_noise10,High-dimensional,0.7,0.8828516377649326
+blobs20d_noise10,High-dimensional,0.8,0.8797687861271677

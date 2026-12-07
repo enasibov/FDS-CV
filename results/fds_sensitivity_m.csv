@@ -1,0 +1,31 @@
+dataset,group,m_type,m,rho
+moons_noise0,Synthetic 2-D,ambient,2.0,0.4179841897233201
+moons_noise0,Synthetic 2-D,TwoNN,2.236265938423176,0.4555335968379447
+moons_noise10,Synthetic 2-D,ambient,2.0,0.681535855448899
+moons_noise10,Synthetic 2-D,TwoNN,2.355568787469656,0.7910784867306607
+moons_noise20,Synthetic 2-D,ambient,2.0,0.5636363636363637
+moons_noise20,Synthetic 2-D,TwoNN,2.345078263678825,0.6038961038961038
+circles_noise0,Synthetic 2-D,ambient,2.0,0.7032484635645303
+circles_noise0,Synthetic 2-D,TwoNN,2.1919474054692563,0.6821773485513608
+circles_noise10,Synthetic 2-D,ambient,2.0,0.4819401444788441
+circles_noise10,Synthetic 2-D,TwoNN,2.205522874648751,0.5521155830753354
+circles_noise20,Synthetic 2-D,ambient,2.0,0.6140350877192983
+circles_noise20,Synthetic 2-D,TwoNN,2.1546659898086777,0.6280701754385966
+vardens_noise0,Synthetic 2-D,ambient,2.0,0.7121367521367521
+vardens_noise0,Synthetic 2-D,TwoNN,2.012559185694709,0.7121367521367521
+vardens_noise10,Synthetic 2-D,ambient,2.0,0.7846153846153845
+vardens_noise10,Synthetic 2-D,TwoNN,1.9294615839640483,0.7839316239316239
+vardens_noise20,Synthetic 2-D,ambient,2.0,0.7123076923076922
+vardens_noise20,Synthetic 2-D,TwoNN,1.98656525878188,0.7169230769230769
+blobs5d_noise0,High-dimensional,ambient,5.0,0.904892234006158
+blobs5d_noise0,High-dimensional,TwoNN,4.886576057005801,0.904892234006158
+blobs5d_noise10,High-dimensional,ambient,5.0,0.8803418803418802
+blobs5d_noise10,High-dimensional,TwoNN,5.158009748739871,0.8803418803418802
+blobs10d_noise0,High-dimensional,ambient,10.0,0.912861624259324
+blobs10d_noise0,High-dimensional,TwoNN,8.767962521121964,0.912861624259324
+blobs10d_noise10,High-dimensional,ambient,10.0,0.938377268058884
+blobs10d_noise10,High-dimensional,TwoNN,8.96569401741319,0.9397466621020198
+blobs20d_noise0,High-dimensional,ambient,20.0,0.9544025157232704
+blobs20d_noise0,High-dimensional,TwoNN,13.052582993870072,0.9544025157232704
+blobs20d_noise10,High-dimensional,ambient,20.0,0.8905587668593449
+blobs20d_noise10,High-dimensional,TwoNN,13.354436390115392,0.9152215799614644
